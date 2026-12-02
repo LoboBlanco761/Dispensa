@@ -41,7 +41,6 @@ MainWindow::~MainWindow()
 
 void MainWindow::settaImg()
 {
-    QString currentExecDir(QCoreApplication::applicationDirPath());
     ui->label_2->setPixmap(QPixmap(":/Immagini/Dispensa256.png"));
 }
 
